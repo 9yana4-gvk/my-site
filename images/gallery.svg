@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 400">
+<rect width="600" height="400" fill="#001a4d"/>
+<rect x="60" y="120" width="480" height="160" rx="12" fill="#1a1a2e" stroke="#FFD700" stroke-width="4"/>
+<rect x="95" y="160" width="110" height="80" rx="4" fill="#0057B7"/>
+<rect x="215" y="160" width="110" height="80" rx="4" fill="#FFD700"/>
+<rect x="335" y="160" width="110" height="80" rx="4" fill="#0057B7"/>
+<rect x="455" y="160" width="75" height="80" rx="4" fill="#FFD700"/>
+<text x="300" y="70" font-size="32" font-weight="bold" fill="#FFD700" text-anchor="middle">КІНО &amp; СЕРІАЛИ</text>
+</svg>
